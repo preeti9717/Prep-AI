@@ -76,6 +76,12 @@
   --chart-4: 271 68% 58%;
   --chart-5: 186 73% 44%;
 
+  --success: 122 39% 49%;
+  --success-foreground: 0 0% 100%;
+  
+  --warning: 36 100% 50%;
+  --warning-foreground: 0 0% 13%;
+
   --font-sans: Inter, system-ui, -apple-system, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: 'Roboto Mono', Menlo, monospace;
@@ -193,6 +199,12 @@
   --chart-3: 36 100% 65%;
   --chart-4: 271 75% 72%;
   --chart-5: 186 80% 60%;
+
+  --success: 122 45% 62%;
+  --success-foreground: 0 0% 100%;
+  
+  --warning: 36 100% 65%;
+  --warning-foreground: 0 0% 13%;
 
   --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.30);
   --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.40);
